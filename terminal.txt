@@ -1,0 +1,239 @@
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (main)
+$ git config --local user.name "amirmohammad-jahani"
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (main)
+$ git config --local user.email "amirmohammadjahani@gmail.com"
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (main)
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (main)
+$ git branch -a
+* main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/feature/loyalty
+  remotes/origin/feature/seasonal
+  remotes/origin/main
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (main)
+$ git switch feature/loyalty
+branch 'feature/loyalty' set up to track 'origin/feature/loyalty'.
+Switched to a new branch 'feature/loyalty'
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (feature/loyalty)
+$ git remote add origin https://github.com/amirmohammad-jahani/exam182.git
+error: remote origin already exists.
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (feature/loyalty)
+$ git remote add origin https://github.com/amirmohammad-jahani/exam182.git
+error: remote origin already exists.
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (feature/loyalty)
+$ git push -u origin main
+fatal: User cancelled dialog.
+remote: Permission to akramebadi1400-cell/exam-shop.git denied to amirmohammad-jahani.
+fatal: unable to access 'https://github.com/akramebadi1400-cell/exam-shop.git/': The requested
+ URL returned error: 403
+wq
+
+wqqwwwq"wqwq
+
+wqqwwwq"wqwq
+
+wqqwwwq"wq
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (feature/loyalty)
+$ wq
+bash: wq: command not found
+
+wqqwwwq"wq
+wqqwwwq"wq
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (feature/loyalty)
+$
+wqqwwwq"wqwqqwwwq"wq
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (feature/loyalty)
+$ git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (main)
+$ git switch feature/seasonal
+branch 'feature/seasonal' set up to track 'origin/feature/seasonal'.
+Switched to a new branch 'feature/seasonal'
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (feature/seasonal)
+$ git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (main)
+$ git push -u origin main
+fatal: User canceled device code authentication
+remote: Permission to akramebadi1400-cell/exam-shop.git denied to amirmohammad-jahani.
+fatal: unable to access 'https://github.com/akramebadi1400-cell/exam-shop.git/': The requested
+ URL returned error: 403
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (main)
+$ git remote -v
+origin  https://github.com/akramebadi1400-cell/exam-shop.git (fetch)
+origin  https://github.com/akramebadi1400-cell/exam-shop.git (push)
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (main)
+$ git remote add origin https://github.com/amirmohammad-jahani/exam182.git
+error: remote origin already exists.
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (main)
+$ git remote set-url origin https://github.com/amirmohammad-jahani/exam182.git
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (main)
+$ git push -u origin main
+Enumerating objects: 8, done.
+Counting objects: 100% (8/8), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (6/6), done.
+Writing objects: 100% (8/8), 882 bytes | 882.00 KiB/s, done.
+Total 8 (delta 1), reused 6 (delta 1), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), done.
+To https://github.com/amirmohammad-jahani/exam182.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (main)
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (main)
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (main)
+$ git remote -v
+origin  https://github.com/amirmohammad-jahani/exam182.git (fetch)  
+origin  https://github.com/amirmohammad-jahani/exam182.git (push)   
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (main)
+$ git branch -a
+  feature/loyalty
+  feature/seasonal
+* main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/feature/loyalty
+  remotes/origin/feature/seasonal
+  remotes/origin/main
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (main)
+$ git branch
+  feature/loyalty
+  feature/seasonal
+* main
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (main)
+$ git add . 
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (main)
+$ git commit -m "s182 initial commit"
+On branch main
+$ git switch -c feature/task1
+Switched to a new branch 'feature/task1'
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (feature/task1)   
+$ touch receipt.py
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (feature/task1)   
+$ git add receipt.py 
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (feature/task1)
+$ git commit -m "add file"
+[feature/task1 ac50e42] add file
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 receipt.py
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (feature/task1)   
+$ git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (main)
+$ git push -u origin feature/task1
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 273 bytes | 273.00 KiB/s, done.        
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)       
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.remote:
+remote: Create a pull request for 'feature/task1' on GitHub by visiting:
+remote:      https://github.com/amirmohammad-jahani/exam182/pull/new/feature/task1
+remote:
+To https://github.com/amirmohammad-jahani/exam182.git
+ * [new branch]      feature/task1 -> feature/task1
+branch 'feature/task1' set up to track 'origin/feature/task1'.      
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (main)
+$ git pull 
+remote: Enumerating objects: 1, done.
+remote: Counting objects: 100% (1/1), done.
+remote: Total 1 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (1/1), 895 bytes | 447.00 KiB/s, done.
+From https://github.com/amirmohammad-jahani/exam182
+   0975d8e..8713d05  main       -> origin/main
+Updating 0975d8e..8713d05
+Fast-forward
+$ git switch -c feature/task2   
+Switched to a new branch 'featur, 0 deletions(-)e/task2'
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (main)exam182/exam-shop (feature/task2)
+$ touch cart.py
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (feature/task2)   
+$ git add cart.py
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (feature/task2)   
+$ git commit -m "add function and change return"
+On branch feature/task2
+nothing to commit, working tree clean
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (feature/task2)
+$ git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (main)
+Merge branch 'feature/loyalty'
+$ git merge feature/task2
+Already up to date.
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (main)
+$ git log --oneline -3
+8713d05 (HEAD -> main, origin/main, origin/HEAD, feature/task2) Merge pull request #2 from amirmohammad-jahani/feature/task1
+ac50e42 (origin/feature/task1, feature/task1) add file
+0975d8e Add gitignore
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (main)
+$ git merge feature/loyalty
+Merge made by the 'ort' strategy.
+ config.py  | 2 +-
+ loyalty.py | 5 +++++
+ 2 files changed, 6 insertions(+), 1 deletion(-)
+ create mode 100644 loyalty.py
+exam182/exam-shop (main)
+$ git merge feature/seasonal
+Auto-merging config.py
+CONFLICT (content): Merge conflict in config.py
+Automatic merge failed; fix conflicts and then commit the result.   
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (main|MERGING)    
+$ git add .
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (main|MERGING)
+$ git commit -m "resolve conflict"
+[main e05999e] resolve conflict
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (main)
+$ touch terminal.txt
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/exam182/exam-shop (main)
+$
